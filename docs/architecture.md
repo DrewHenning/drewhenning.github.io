@@ -27,7 +27,7 @@ A deploy takes about 3 minutes from push to live.
 | DNS proxy | On (orange cloud) | Caching, HTTPS and Web Analytics.  See [the decision](decisions/2026-12-15-cloudflare-proxy.md) |
 | Always Use HTTPS | On | Redirects `http://` to `https://` |
 | HTTPS certificate | Issued by Cloudflare | GitHub can't issue one while the proxy is on, so GitHub's "Enforce HTTPS" option stays off |
-| SSL/TLS mode | Should be **Full**, not Full (strict) | Full (strict) needs a GitHub certificate, which doesn't exist, so the site would break |
+| SSL/TLS mode | **Full**, confirmed 2026-12-15.  Automatic mode is on | Full (strict) needs a GitHub certificate, which doesn't exist, so the site would break.  Automatic mode only picks modes that work, so it won't switch to strict |
 | Caching | Images, CSS and JS for 4 hours.  HTML isn't cached | Replace an image by giving it a new file name, or the old one keeps showing |
 | Web Analytics | On, automatic | Cloudflare adds its own script to pages.  Don't add one to the site |
 
