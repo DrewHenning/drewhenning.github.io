@@ -1,5 +1,6 @@
 ---
 title: Test Network Ports on Nutanix CVMs
+description: "How to test TCP port connectivity from a Nutanix CVM with netcat, like checking port 2020 before you set up replication."
 date: 2018-12-12 17:00:00 -0600
 categories: [Nutanix]
 tags: [ahv,cvm,networking]     # TAG names should always be lowercase

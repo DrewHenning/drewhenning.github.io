@@ -1,5 +1,6 @@
 ---
 title: Determine if Hyper-Threading is Enabled on a Nutanix AHV Host
+description: "A quick CLI check to see if Hyper-Threading is enabled on every host in a Nutanix AHV cluster."
 date: 2020-10-01 17:00:00 -0600
 categories: [Nutanix]
 tags: [ahv]     # TAG names should always be lowercase

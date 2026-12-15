@@ -1,5 +1,6 @@
 ---
 title: Nutanix Network Bandwidth Test
+description: "Use the built-in diagnostics script to run iPerf between every CVM and check network throughput across a Nutanix cluster."
 date: 2019-01-26 17:00:00 -0600
 categories: [Nutanix]
 tags: [ahv,cvm,iperf,networking]     # TAG names should always be lowercase

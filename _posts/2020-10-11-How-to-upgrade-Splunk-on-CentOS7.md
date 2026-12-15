@@ -1,5 +1,6 @@
 ---
 title: How to upgrade Splunk on CentOS7
+description: "The steps I used to upgrade a small Splunk Enterprise server from 7.1.2 to 7.3.2 on CentOS 7."
 date: 2020-10-11 17:00:00 -0600
 categories: [Splunk]
 tags: [centos]     # TAG names should always be lowercase

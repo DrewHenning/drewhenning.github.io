@@ -1,5 +1,6 @@
 ---
-title: Nutanix AHV - Network LLDP/CDP Information
+title: Nutanix AHV LLDP and CDP Information
+description: "How to see which switch ports your Nutanix AHV hosts connect to using LLDP and CDP, and how to turn on LLDP transmit."
 date: 2020-12-03 17:00:00 -0600
 categories: [Nutanix]
 tags: [ahv,networking]     # TAG names should always be lowercase
